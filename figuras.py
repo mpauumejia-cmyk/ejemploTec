@@ -3,7 +3,7 @@ def rectangulo(base, altura):
 	perimetro = 2 * (base + altura)
 	return area, perimetro
 
-def circulo(radio):
+def circle(radio):
 	area = 3.1416 * radio * radio
 	perimetro = 3.1416 * (2*radio)
 	return area, perimetro 
